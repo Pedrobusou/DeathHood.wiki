@@ -10,7 +10,7 @@
       1. Comida
       1. Armas
       1. Materiales(?)
-1. **Jugador**
+1. [**Jugador**](https://github.com/Pedrobusou/DeathHood/wiki/Jugador)
    1. Correr
    1. Atacar
    1. Lanzar

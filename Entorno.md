@@ -5,7 +5,7 @@ Un día durará 20 minutos (¿).
 
 ## 1.2 Tiempo atmosférico
 ### 1.2.1. Lluvia
-Limpia al jugador.
+[Limpia al jugador.](https://github.com/Pedrobusou/DeathHood/wiki/Jugador#7-higiene)
 
 ### 1.2.2. Nieve y frío
 Ralentizarán al jugador y a los zombis.

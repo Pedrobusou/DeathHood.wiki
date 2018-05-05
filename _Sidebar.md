@@ -29,7 +29,7 @@
    1. Postre
    1. Inanición
    1. Mente frágil
-1. **Modos de juego**
+1. [**Modos de juego**](https://github.com/Pedrobusou/DeathHood/wiki/Modos-de-juego)
    1. PvE
       1. Singleplayer
       1. Multiplayer

@@ -19,7 +19,7 @@
    1. Camuflaje
    1. Higiene
    1. Hambre
-1. **Zombis**
+1. [**Zombis**](https://github.com/Pedrobusou/DeathHood/wiki/Zombis)
    1. Vista
    1. Oído
    1. Olfato

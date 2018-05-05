@@ -25,7 +25,7 @@ No debe ser muy extenso, con el fin de no alargar demasiado la partida.
 
 # 3. Recursos
 ## 3.1. Comida
-Necesaria para la supervivencia del jugador, aunque puede utilizarse con otros fines (como Lanzar o actuar de cebo). No debe haber demasiada, sino haría la partida demasiado larga.
+Necesaria para la [supervivencia del jugador](https://github.com/Pedrobusou/DeathHood/wiki/Jugador#8-hambre), aunque puede utilizarse con otros fines (como [Lanzar](https://github.com/Pedrobusou/DeathHood/wiki/Jugador#3-lanzar) o actuar de [cebo](https://github.com/Pedrobusou/DeathHood/wiki/Zombis#3-olfato)). No debe haber demasiada, sino haría la partida demasiado larga.
 
 ## 3.2. Armas
 Death Hood es un juego de supervivencia, por lo que el armamento será bastante limitado. Armas cuerpo a cuerpo DIY y alguna pistola con poca munición.

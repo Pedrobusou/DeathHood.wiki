@@ -24,7 +24,7 @@
    1. Oído
    1. Olfato
    1. Spawn
-1. **Condiciones de victoria**
+1. [**Condiciones de victoria**](https://github.com/Pedrobusou/DeathHood/wiki/Condiciones-de-victoria)
    1. Sólo puede haber un Adán
    1. Postre
    1. Inanición

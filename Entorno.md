@@ -11,7 +11,7 @@ Un día durará 20 minutos (¿).
 Ralentizarán al jugador y a los zombis.
 
 ### 1.2.3. Viento
-Afectará a la trayectoria de los objetos que lance el jugador.
+Afectará a la trayectoria de los objetos que [lance](https://github.com/Pedrobusou/DeathHood/wiki/Jugador#3-lanzar) el jugador.
 
 ### 1.2.4. Calor
 Hará sudar al jugador

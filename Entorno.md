@@ -14,7 +14,7 @@ Ralentizarán al jugador y a los zombis.
 Afectará a la trayectoria de los objetos que [lance](https://github.com/Pedrobusou/DeathHood/wiki/Jugador#3-lanzar) el jugador.
 
 ### 1.2.4. Calor
-Hará sudar al jugador
+[Hará sudar al jugador](https://github.com/Pedrobusou/DeathHood/wiki/Jugador#7-higiene)
 
 # 2. Mapa
 No debe ser muy extenso, con el fin de no alargar demasiado la partida.

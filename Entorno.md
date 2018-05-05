@@ -21,7 +21,7 @@ No debe ser muy extenso, con el fin de no alargar demasiado la partida.
 
 ## 2.1. Edificios
 ## 2.2. Calles
-##2.3. Bajo tierra (cloacas, metro)
+## 2.3. Bajo tierra (cloacas, metro)
 
 # 3. Recursos
 ## 3.1. Comida

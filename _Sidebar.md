@@ -1,4 +1,4 @@
-**1. [Entorno](https://github.com/Pedrobusou/DeathHood/wiki/Entorno)**
+1. [**Entorno**](https://github.com/Pedrobusou/DeathHood/wiki/Entorno)
    1. Tiempo
       1. Ciclo de día y noche
       1. Tiempo atmosférico
@@ -10,7 +10,7 @@
       1. Comida
       1. Armas
       1. Materiales(?)
-1. Jugador
+1. **Jugador**
    1. Correr
    1. Atacar
    1. Lanzar
@@ -19,17 +19,17 @@
    1. Camuflaje
    1. Higiene
    1. Hambre
-1. Zombis
+1. **Zombis**
    1. Vista
    1. Oído
    1. Olfato
    1. Spawn
-1. Condiciones de victoria
+1. **Condiciones de victoria**
    1. Sólo puede haber un Adán
    1. Postre
    1. Inanición
    1. Mente frágil
-1. Modos de juego
+1. **Modos de juego**
    1. PvE
       1. Singleplayer
       1. Multiplayer
